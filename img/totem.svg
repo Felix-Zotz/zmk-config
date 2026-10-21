@@ -169,8 +169,8 @@ path.combo {
 </g>
 <g transform="translate(476, 70)" class="key keypos-10">
 <rect rx="6" ry="6" x="-12" y="-26" width="24" height="52" class="key"/>
-<a href="#Game">
-<text x="0" y="0" class="key tap layer-activator">Game</text>
+<a href="#qwertz">
+<text x="0" y="0" class="key tap layer-activator">qwertz</text>
 </a></g>
 <g transform="translate(34, 154) rotate(-10.0)" class="key keypos-11">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
@@ -317,8 +317,8 @@ path.combo {
 <path d="M328,251 l-45,-10" class="combo"/>
 <path d="M328,251 l44,14" class="combo"/>
 <rect rx="6" ry="6" x="314" y="238" width="28" height="26" class="combo"/>
-<a href="#Game">
-<text x="328" y="251" class="combo tap layer-activator">Game</text>
+<a href="#qwertz">
+<text x="328" y="251" class="combo tap layer-activator">qwertz</text>
 </a><text x="328" y="262" class="combo hold">toggle</text>
 </g>
 </g>
@@ -527,8 +527,8 @@ path.combo {
 <path d="M328,251 l-45,-10" class="combo"/>
 <path d="M328,251 l44,14" class="combo"/>
 <rect rx="6" ry="6" x="314" y="238" width="28" height="26" class="combo"/>
-<a href="#Game">
-<text x="328" y="251" class="combo tap layer-activator">Game</text>
+<a href="#qwertz">
+<text x="328" y="251" class="combo tap layer-activator">qwertz</text>
 </a><text x="328" y="262" class="combo hold">toggle</text>
 </g>
 </g>
@@ -715,8 +715,8 @@ path.combo {
 <path d="M328,251 l-45,-10" class="combo"/>
 <path d="M328,251 l44,14" class="combo"/>
 <rect rx="6" ry="6" x="314" y="238" width="28" height="26" class="combo"/>
-<a href="#Game">
-<text x="328" y="251" class="combo tap layer-activator">Game</text>
+<a href="#qwertz">
+<text x="328" y="251" class="combo tap layer-activator">qwertz</text>
 </a><text x="328" y="262" class="combo hold">toggle</text>
 </g>
 </g>
@@ -899,54 +899,54 @@ path.combo {
 <path d="M328,251 l-45,-10" class="combo"/>
 <path d="M328,251 l44,14" class="combo"/>
 <rect rx="6" ry="6" x="314" y="238" width="28" height="26" class="combo"/>
-<a href="#Game">
-<text x="328" y="251" class="combo tap layer-activator">Game</text>
+<a href="#qwertz">
+<text x="328" y="251" class="combo tap layer-activator">qwertz</text>
 </a><text x="328" y="262" class="combo hold">toggle</text>
 </g>
 </g>
 </g>
-<g transform="translate(30, 1462)" class="layer-Game">
-<text x="0" y="28" class="label" id="Game">Game:</text>
+<g transform="translate(30, 1462)" class="layer-qwertz">
+<text x="0" y="28" class="label" id="qwertz">qwertz:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(87, 113) rotate(-10.0)" class="key keypos-0">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">B</text>
+<text x="0" y="0" class="key tap">Q</text>
 </g>
 <g transform="translate(154, 62) rotate(-4.0)" class="key keypos-1">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">L</text>
+<text x="0" y="0" class="key tap">W</text>
 </g>
 <g transform="translate(222, 28)" class="key keypos-2">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">D</text>
+<text x="0" y="0" class="key tap">E</text>
 </g>
 <g transform="translate(281, 56)" class="key keypos-3">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">W</text>
+<text x="0" y="0" class="key tap">R</text>
 </g>
 <g transform="translate(340, 65)" class="key keypos-4">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Z</text>
+<text x="0" y="0" class="key tap">T</text>
 </g>
 <g transform="translate(530, 65)" class="key keypos-5">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">;</text>
+<text x="0" y="0" class="key tap">Z</text>
 </g>
 <g transform="translate(589, 56)" class="key keypos-6">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">F</text>
+<text x="0" y="0" class="key tap">U</text>
 </g>
 <g transform="translate(649, 28)" class="key keypos-7">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">O</text>
+<text x="0" y="0" class="key tap">I</text>
 </g>
 <g transform="translate(716, 62) rotate(4.0)" class="key keypos-8">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">U</text>
+<text x="0" y="0" class="key tap">O</text>
 </g>
 <g transform="translate(783, 113) rotate(10.0)" class="key keypos-9">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">J</text>
+<text x="0" y="0" class="key tap">P</text>
 </g>
 <g transform="translate(476, 70)" class="key held keypos-10">
 <rect rx="6" ry="6" x="-12" y="-26" width="24" height="52" class="key held"/>
@@ -957,19 +957,19 @@ path.combo {
 </g>
 <g transform="translate(97, 168) rotate(-10.0)" class="key keypos-12">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">N</text>
+<text x="0" y="0" class="key tap">A</text>
 </g>
 <g transform="translate(158, 118) rotate(-4.0)" class="key keypos-13">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">R</text>
+<text x="0" y="0" class="key tap">S</text>
 </g>
 <g transform="translate(222, 84)" class="key keypos-14">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">T</text>
+<text x="0" y="0" class="key tap">D</text>
 </g>
 <g transform="translate(281, 112)" class="key keypos-15">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">S</text>
+<text x="0" y="0" class="key tap">F</text>
 </g>
 <g transform="translate(340, 121)" class="key keypos-16">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
@@ -977,37 +977,35 @@ path.combo {
 </g>
 <g transform="translate(530, 121)" class="key keypos-17">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">Y</text>
+<text x="0" y="0" class="key tap">H</text>
 </g>
 <g transform="translate(589, 112)" class="key keypos-18">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">H</text>
+<text x="0" y="0" class="key tap">J</text>
 </g>
 <g transform="translate(649, 84)" class="key keypos-19">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">A</text>
+<text x="0" y="0" class="key tap">K</text>
 </g>
 <g transform="translate(712, 118) rotate(4.0)" class="key keypos-20">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">E</text>
+<text x="0" y="0" class="key tap">L</text>
 </g>
 <g transform="translate(773, 168) rotate(10.0)" class="key keypos-21">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">I</text>
+<text x="0" y="0" class="key tap">;</text>
 </g>
 <g transform="translate(836, 154) rotate(10.0)" class="key keypos-22">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">/</text>
+<text x="0" y="0" class="key tap">[</text>
 </g>
 <g transform="translate(44, 209) rotate(-10.0)" class="key keypos-23">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">TAB</text>
+<text x="0" y="0" class="key tap">LSHIFT</text>
 </g>
 <g transform="translate(107, 223) rotate(-10.0)" class="key keypos-24">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">LEFT</tspan><tspan x="0" dy="1.2em">SHIFT</tspan>
-</text>
+<text x="0" y="0" class="key tap">Y</text>
 </g>
 <g transform="translate(162, 174) rotate(-4.0)" class="key keypos-25">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
@@ -1015,23 +1013,23 @@ path.combo {
 </g>
 <g transform="translate(222, 140)" class="key keypos-26">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">M</text>
+<text x="0" y="0" class="key tap">C</text>
 </g>
 <g transform="translate(281, 168)" class="key keypos-27">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">C</text>
+<text x="0" y="0" class="key tap">V</text>
 </g>
 <g transform="translate(340, 177)" class="key keypos-28">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">V</text>
+<text x="0" y="0" class="key tap">B</text>
 </g>
 <g transform="translate(530, 177)" class="key keypos-29">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">K</text>
+<text x="0" y="0" class="key tap">N</text>
 </g>
 <g transform="translate(589, 168)" class="key keypos-30">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">P</text>
+<text x="0" y="0" class="key tap">M</text>
 </g>
 <g transform="translate(649, 140)" class="key keypos-31">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
@@ -1043,31 +1041,31 @@ path.combo {
 </g>
 <g transform="translate(764, 223) rotate(10.0)" class="key keypos-33">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">-</text>
+<text x="0" y="0" class="key tap">/</text>
 </g>
 <g transform="translate(826, 209) rotate(10.0)" class="key keypos-34">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">F13</text>
+<text x="0" y="0" class="key tap">&#x27;</text>
 </g>
 <g transform="translate(264, 236)" class="key keypos-35">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap"><tspan style="font-size: 78%">BACKSPACE</tspan></text>
+<text x="0" y="0" class="key tap">LCTRL</text>
 </g>
 <g transform="translate(330, 245) rotate(15.0)" class="key keypos-36">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">SPACE</text>
+<text x="0" y="0" class="key tap">LMETA</text>
 </g>
 <g transform="translate(391, 270) rotate(30.0)" class="key keypos-37">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">ENTER</text>
+<text x="0" y="0" class="key tap">SPACE</text>
 </g>
 <g transform="translate(480, 270) rotate(-30.0)" class="key keypos-38">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">&amp;</text>
+<text x="0" y="0" class="key tap">ENTER</text>
 </g>
 <g transform="translate(540, 245) rotate(-15.0)" class="key keypos-39">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
-<text x="0" y="0" class="key tap">F14</text>
+<text x="0" y="0" class="key tap"><tspan style="font-size: 78%">BACKSPACE</tspan></text>
 </g>
 <g transform="translate(606, 236)" class="key keypos-40">
 <rect rx="6" ry="6" x="-28" y="-26" width="55" height="52" class="key"/>
@@ -1077,8 +1075,8 @@ path.combo {
 <path d="M328,251 l-45,-10" class="combo"/>
 <path d="M328,251 l44,14" class="combo"/>
 <rect rx="6" ry="6" x="314" y="238" width="28" height="26" class="combo"/>
-<a href="#Game">
-<text x="328" y="251" class="combo tap layer-activator">Game</text>
+<a href="#qwertz">
+<text x="328" y="251" class="combo tap layer-activator">qwertz</text>
 </a><text x="328" y="262" class="combo hold">toggle</text>
 </g>
 </g>
