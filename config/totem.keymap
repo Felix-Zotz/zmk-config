@@ -12,7 +12,6 @@
 //
 // This keymap is meant to be used with the EurKEY layout.
 
-#include <dt-bindings/zmk/mouse.h>
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/pointing.h>
@@ -22,13 +21,6 @@
 #define Nav         2
 #define NumSym      3
 #define qwertz        4
-
-&mt {
-    quick-tap-ms = <100>;
-    global-quick-tap;
-    flavor = "tap-preferred";
-    tapping-term-ms = <170>;
-};
 
 &lt {
     tapping-term-ms = <240>;
@@ -46,60 +38,6 @@
             tapping-term-ms = <150>;
             global-quick-tap;
             bindings = <&kp>, <&kp>;
-        };
-
-        f1s: f1or11 {
-            compatible = "zmk,behavior-mod-morph";
-            label = "F1OR11";
-            bindings = <&kp F1>, <&kp F11>;
-
-            #binding-cells = <0>;
-            mods = <(MOD_LSFT|MOD_RSFT)>;
-        };
-
-        f2s: f2_or_f12 {
-            compatible = "zmk,behavior-mod-morph";
-            label = "F2_OR_F12";
-            bindings = <&kp F2>, <&kp F12>;
-
-            #binding-cells = <0>;
-            mods = <(MOD_LSFT|MOD_RSFT)>;
-        };
-
-        sqns: single_quote_no_shift {
-            compatible = "zmk,behavior-mod-morph";
-            label = "SINGLE_QUOTE_NO_SHIFT";
-            bindings = <&kp SQT>, <&kp SQT>;
-
-            #binding-cells = <0>;
-            mods = <(MOD_LSFT|MOD_RSFT)>;
-        };
-
-        dqns: double_quote_no_shift {
-            compatible = "zmk,behavior-mod-morph";
-            label = "DOUBLE_QUOTE_NO_SHIFT";
-            bindings = <&kp DQT>, <&kp DQT>;
-
-            #binding-cells = <0>;
-            mods = <(MOD_LSFT|MOD_RSFT)>;
-        };
-
-        eqns: equal_no_shift {
-            compatible = "zmk,behavior-mod-morph";
-            label = "EQUAL_NO_SHIFT";
-            bindings = <&kp EQUAL>, <&kp EQUAL>;
-
-            #binding-cells = <0>;
-            mods = <(MOD_LSFT|MOD_RSFT)>;
-        };
-
-        df: double_function {
-            compatible = "zmk,behavior-hold-tap";
-            label = "DOUBLE_FUNCTION";
-            bindings = <&kp>, <&kp>;
-
-            #binding-cells = <2>;
-            tapping-term-ms = <150>;
         };
     };
 
