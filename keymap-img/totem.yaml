@@ -1,0 +1,170 @@
+layout: {zmk_keyboard: totem}
+layers:
+  Base:
+  - [B, L, D, W, Z, ;, F, O, U, J, qwertz, ESCAPE]
+  - - {t: N, h: LMETA}
+    - {t: R, h: LALT}
+    - {t: T, h: LSHFT}
+    - {t: S, h: LCTRL}
+    - G
+    - Y
+    - {t: H, h: RCTRL}
+    - {t: A, h: RSHFT}
+    - {t: E, h: LALT}
+    - {t: I, h: RMETA}
+    - /
+    - (
+  - [Q, X, M, C, V, K, P, ',', ., '-', ), BACKSPACE]
+  - - {t: SPACE, h: NumSym}
+    - {t: ENTER, h: RALT}
+    - {t: '&', h: Media}
+    - {t: TAB, h: Nav}
+    - DELETE
+  Media:
+  - - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - BRI UP
+    - MUTE
+    - VOL UP
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - '&msc SCRL_LEFT'
+    - '&mmv MOVE_LEFT'
+    - '&mmv MOVE_UP'
+    - '&mmv MOVE_RIGHT'
+    - '&msc SCRL_RIGHT'
+    - {t: ▽, type: trans}
+    - {t: PREV, h: RCTRL}
+    - {t: PP, h: RSHFT}
+    - {t: STOP, h: LALT}
+    - {t: NEXT, h: RMETA}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - '&msc SCRL_DOWN'
+    - '&mmv MOVE_DOWN'
+    - '&msc SCRL_UP'
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - BRI DEC
+    - MUTE
+    - VOL DN
+    - PSCRN
+    - {t: ▽, type: trans}
+    - '&mkp MB2'
+  - - '&mkp MB1'
+    - '&mkp MB3'
+    - {type: held}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  Nav:
+  - - {t: ▽, type: trans}
+    - Ctl+Sft+E
+    - Ctl+Sft+G
+    - Ctl+`
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - Ctl+LEFT
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - Ctl+RIGHT
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - CAPS
+    - LEFT
+    - DOWN
+    - UP
+    - RIGHT
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - Ctl+B
+    - Ctl+J
+    - Ctl+Alt+B
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - HOME
+    - Ctl+END
+    - Ctl+HOME
+    - END
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {type: held}
+    - {t: ▽, type: trans}
+  NumSym:
+  - - F2
+    - F3
+    - F4
+    - F5
+    - F6
+    - F7
+    - F8
+    - F9
+    - F10
+    - F11
+    - {t: ▽, type: trans}
+    - F1
+  - - {t: '0', h: LMETA}
+    - {t: '1', h: LALT}
+    - {t: '2', h: LSHFT}
+    - {t: '3', h: LCTRL}
+    - '4'
+    - '5'
+    - {t: '6', h: RCTRL}
+    - {t: '7', h: RSHFT}
+    - {t: '8', h: LALT}
+    - {t: '9', h: RMETA}
+    - F12
+    - {t: ▽, type: trans}
+  - - '`'
+    - ''''
+    - '['
+    - '{'
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - '}'
+    - ']'
+    - '='
+    - +
+    - \
+    - {t: ▽, type: trans}
+  - - {type: held}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  qwertz:
+  - - Q
+    - W
+    - E
+    - R
+    - T
+    - Z
+    - U
+    - I
+    - O
+    - P
+    - {type: held}
+    - ESCAPE
+  - [A, S, D, F, G, H, J, K, L, ;, '[', LSHIFT]
+  - [Y, X, C, V, B, N, M, ',', ., /, '''', LCTRL]
+  - [LMETA, SPACE, ENTER, BACKSPACE, DELETE]
+combos:
+- p: [12, 21]
+  k: '&caps_word'
+  l: [Base]
+- p: [35, 36, 37]
+  k: {t: qwertz, h: toggle}
