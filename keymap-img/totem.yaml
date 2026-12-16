@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: totem}
 layers:
   Base:
-  - [B, L, D, W, Z, ;, F, O, U, J, qwertz, ESCAPE]
+  - [B, L, D, W, Z, ;, F, O, U, J, Game, ESCAPE]
   - - {t: N, h: LMETA}
     - {t: R, h: LALT}
     - {t: T, h: LSHFT}
@@ -146,25 +146,51 @@ layers:
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
-  qwertz:
-  - - Q
-    - W
-    - E
-    - R
-    - T
-    - Z
-    - U
-    - I
-    - O
-    - P
+  Game:
+  - - '7'
+    - F3
+    - F4
+    - '5'
+    - F5
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
     - {type: held}
     - ESCAPE
-  - [A, S, D, F, G, H, J, K, L, ;, '[', LSHIFT]
-  - [Y, X, C, V, B, N, M, ',', ., /, '''', LCTRL]
-  - [LMETA, SPACE, ENTER, BACKSPACE, DELETE]
+  - - '3'
+    - LEFT
+    - UP
+    - RIGHT
+    - F
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - Q
+  - - LSHIFT
+    - '9'
+    - '8'
+    - '2'
+    - '1'
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - '4'
+  - - LCTRL
+    - '6'
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
 combos:
 - p: [12, 21]
   k: '&caps_word'
   l: [Base]
 - p: [35, 36, 37]
-  k: {t: qwertz, h: toggle}
+  k: {t: Game, h: toggle}
