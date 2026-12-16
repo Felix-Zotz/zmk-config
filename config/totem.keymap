@@ -105,10 +105,10 @@
         Game {
             label = "Game";
             bindings = <
-            &kp 7      &kp F3    &kp F4  &kp 5      &kp F5  &trans  &trans  &trans  &trans  &trans  &trans
-&kp ESCAPE  &kp 3      &kp LEFT  &kp UP  &kp RIGHT  &kp F   &trans  &trans  &trans  &trans  &trans  &trans
-&kp Q       &kp LSHIFT &kp 9     &kp 8   &kp 2      &kp 1   &trans  &trans  &trans  &trans  &trans  &trans
-                                 &kp 4   &kp LCTRL  &kp 6   &trans  &trans  &trans
+            &kp N7      &kp F3    &kp F4  &kp N5     &kp F5  &trans  &trans  &trans  &trans  &trans  &trans
+&kp ESCAPE  &kp N3      &kp LEFT  &kp UP  &kp RIGHT  &kp F   &trans  &trans  &trans  &trans  &trans  &trans
+&kp Q       &kp LSHIFT  &kp N9    &kp N8  &kp N2     &kp N1  &trans  &trans  &trans  &trans  &trans  &trans
+                                  &kp N4  &kp LCTRL  &kp N6  &trans  &trans  &trans
             >;
         };
     };
